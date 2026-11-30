@@ -1,1 +1,0 @@
-# Minttra_fullstack
